@@ -1,0 +1,5 @@
+# 构建产物（可用 scripts/build-single.sh 重新生成）
+dist/
+# Python 测试缓存
+__pycache__/
+*.pyc
